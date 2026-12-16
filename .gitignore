@@ -1,0 +1,7 @@
+
+.venv/
+__pycache__/
+*.pyc
+models/*.joblib
+evaluation_results.csv
+predictions.csv
